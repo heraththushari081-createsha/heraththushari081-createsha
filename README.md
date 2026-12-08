@@ -1,9 +1,15 @@
-Hi, I'm Oshadha 👋
+Hi, I'm Oshadha
 
-🇱🇰 Student from Sri Lanka
-💻 Learning C++
-🎯 Dream: Study Computer Science in Turkey 🇹🇷
-🏆 Codefest 2nd Place | STEM Bronze Medal
-🌱 Currently practicing for NOI
+Student from Sri Lanka
+Learning C++
+Dream: Study Computer Science in Turkey
+
+Achievements:
+- GOLD Medal - Coding, 5th STEM Olympiad, Germany
+- SILVER Medal - AI Challenge, 5th STEM Olympiad
+- BRONZE Medal - Coding, 4th STEM Olympiad
+- Codefest 2nd Place
+
+Currently practicing for NOI
 
 Thanks for visiting my profile!
