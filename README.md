@@ -9,7 +9,7 @@ Achievements:
 - SILVER Medal - AI Challenge, 5th STEM Olympiad
 - BRONZE Medal - Coding, 4th STEM Olympiad
 - Codefest 2nd Place
-
+- Completed 322 Projects in DP Coding
 Currently practicing for NOI
 
 Thanks for visiting my profile!
